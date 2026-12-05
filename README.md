@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FinVault — Loan EMI Calculator (INR)
 
 A premium, real-time **Loan EMI Calculator** fintech dashboard built with React, Vite, and Tailwind CSS. Designed with a dark navy institutional UI, emerald accents, tabular financial typography, interactive visualizations, and complete reducing-balance amortization schedules in Indian Rupees (`₹` INR).
@@ -89,3 +90,7 @@ $$\text{EMI} = \frac{P}{n}, \quad \text{Total Interest} = 0$$
    ```bash
    npm run preview
    ```
+=======
+# loan-emi-calculator
+Developed a responsive Loan EMI Calculator using React.js, JavaScript, CSS3, and Vite. It calculates monthly EMI, total interest, and total repayment based on loan amount, interest rate, and tenure. Features include real-time calculations, input validation, zero-interest support, principal-interest breakdown, and a modern user-friendly interface.
+>>>>>>> 3ce54105fc926ff05110f2b51c3b51cc7c7aac45
